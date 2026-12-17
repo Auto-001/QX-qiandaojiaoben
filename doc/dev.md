@@ -168,7 +168,7 @@ function getTodayStr() {
   "tasks": [
     {
       "name": "手动执行签到",
-      "script": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js",
+      "script": "https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js",
       "cron": "0 8 * * *"
     }
   ]
@@ -183,17 +183,17 @@ demo.example.com
 
 Rewrite 规则：
 ```
-^https?://demo.example.com/login url script-response-body https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
+^https?://demo.example.com/login url script-response-body https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
 ```
 
 task_local 定时（推荐，稳定性优先）：
 ```
-0 8 * * * https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js, tag=Demo签到, enabled=true
+0 8 * * * https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js, tag=Demo签到, enabled=true
 ```
 
 ## 五、BoxJs 订阅地址
 ```
-https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/boxjs/demo.task.json
+https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/boxjs/demo.task.json
 ```
 
 ## 六、运行流程

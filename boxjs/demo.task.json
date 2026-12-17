@@ -41,7 +41,7 @@
   "tasks": [
     {
       "name": "手动执行签到",
-      "script": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js",
+      "script": "https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js",
       "cron": "0 8 * * *"
     }
   ]

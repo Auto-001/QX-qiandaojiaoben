@@ -13,18 +13,18 @@ Quantumult X + BoxJs 签到模板仓库
 ## 使用
 BoxJs 订阅地址（ghproxy 加速）
 ```
-https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/boxjs/demo.task.json
+https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/boxjs/demo.task.json
 ```
 
 ## Quantumult X 配套
 1. MITM host：`demo.example.com`
 2. Rewrite 抓 Cookie 规则
 ```
-^https?://demo.example.com/login url script-response-body https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
+^https?://demo.example.com/login url script-response-body https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
 ```
 3. task_local 定时任务
 ```
-0 8 * * * https://mirror.ghproxy.com/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js, tag=Demo签到, enabled=true
+0 8 * * * https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js, tag=Demo签到, enabled=true
 ```
 
 ## 文档
