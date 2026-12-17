@@ -17,10 +17,10 @@ https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben
 ```
 
 ## Quantumult X 配套
-1. MITM host：`demo.example.com`
-2. Rewrite 抓 Cookie 规则
+1. MITM host：`ikuuu.top`
+2. Rewrite 抓 Cookie 规则（匹配 ikuuu.top 真实登录接口）
 ```
-^https?://demo.example.com/login url script-response-body https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
+^https?://ikuuu\.top/auth/login url script-response-body https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/capture_demo.js
 ```
 3. task_local 定时任务
 ```
