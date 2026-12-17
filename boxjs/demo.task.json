@@ -1,48 +1,39 @@
 {
-  "name": "Demo 签到增强版",
-  "desc": "Cookie捕获 + 签到 + 面板回显时间与结果 + 同一天防重复签到",
+  "id": "auto001.qx.qiandaojiaoben",
+  "name": "QX 签到模板",
   "author": "Auto-001",
-  "version": "1.2.0",
-  "settings": [
+  "icon": "https://raw.githubusercontent.com/Orz-3/mini/master/Color/appstore.png",
+  "repo": "https://github.com/Auto-001/QX-qiandaojiaoben",
+  "apps": [
     {
-      "id": "demo_cookie",
-      "name": "站点 Cookie",
-      "type": "text",
-      "default": ""
-    },
-    {
-      "id": "demo_last_sign",
-      "name": "上次签到时间",
-      "type": "text",
-      "default": "暂未签到",
-      "disabled": true
-    },
-    {
-      "id": "demo_last_sign_date",
-      "name": "签到日期标记",
-      "type": "text",
-      "default": "",
-      "disabled": true
-    },
-    {
-      "id": "demo_last_result",
-      "name": "签到结果",
-      "type": "text",
-      "default": "暂无记录",
-      "disabled": true
-    },
-    {
-      "id": "demo_notify",
-      "name": "开启签到通知",
-      "type": "boolean",
-      "default": true
-    }
-  ],
-  "tasks": [
-    {
-      "name": "手动执行签到",
-      "script": "https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js",
-      "cron": "0 8 * * *"
+      "id": "demo_sign",
+      "name": "Demo 签到增强版",
+      "desc": "Cookie捕获 + 签到 + 面板回显时间与结果 + 同一天防重复签到",
+      "author": "Auto-001",
+      "repo": "https://github.com/Auto-001/QX-qiandaojiaoben",
+      "keys": ["demo_cookie", "demo_last_sign", "demo_last_sign_date", "demo_last_result", "demo_notify"],
+      "settings": [
+        {
+          "id": "demo_cookie",
+          "name": "站点 Cookie",
+          "val": "",
+          "type": "text",
+          "desc": "登录站点后由 Rewrite 自动捕获，也可手动粘贴"
+        },
+        {
+          "id": "demo_notify",
+          "name": "开启签到通知",
+          "val": true,
+          "type": "boolean",
+          "desc": "签到成功、跳过或失败时发送通知"
+        }
+      ],
+      "scripts": [
+        {
+          "name": "手动执行签到",
+          "script": "https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js"
+        }
+      ]
     }
   ]
 }
