@@ -31,7 +31,7 @@
       "scripts": [
         {
           "name": "手动执行签到",
-          "script": "https://ghproxy.net/https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js"
+          "script": "script": "https://raw.githubusercontent.com/Auto-001/QX-qiandaojiaoben/main/scripts/sign_demo.js"
         }
       ]
     }
